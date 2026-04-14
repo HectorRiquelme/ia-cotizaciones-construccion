@@ -4,6 +4,13 @@ Asistente automatico de cotizaciones para una empresa de construccion chilena,
 construido con **Next.js 14** (App Router) y **Supabase**. Incluye panel de
 administracion, tabla de precios editable, historial y metricas.
 
+
+## Pantallas
+
+![cotizaciones-form](docs/screenshots/cotizaciones-form.png)
+
+![cotizaciones-admin](docs/screenshots/cotizaciones-admin.png)
+
 Autor: **Hector Riquelme** ([@HectorRiquelme](https://github.com/HectorRiquelme))
 
 ## Caracteristicas
